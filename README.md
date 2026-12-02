@@ -32,19 +32,22 @@ All decisions are integer basis-point arithmetic over the close history.
 No wall clock, no network, no files, no randomness: two runs on the same
 bars produce the same orders.
 
-## Dev-window results (local replay, 1,440 bars)
+## Dev-window results (`makefun grade-local`, process driver)
 
 | metric | value |
 |---|---|
-| Net PnL | +$5.24 |
+| Net PnL | **+5.51 USDC** |
 | Trades | 148 |
-| Max drawdown | −0.81% |
-| Min trades in any 4h block | 24 |
-| Rider | +$13.15 on 2 trips |
-| Dart | −$7.91 on 72 trips |
+| Max drawdown | 0.81% |
+| Fees paid | 7.20 USDC |
+| Rejected orders | 0 |
+| Guardrails | met (trades, symbols, drawdown) |
+| Min trades in any 4h block (local replay) | 24 |
 
-The dart loses about $0.11 per trip after costs; that is the price of the
-trade count, and the rider's two trend rides more than pay for it.
+In a local replay the split is: rider +$13.15 on 2 trips, dart −$7.91 on
+72 trips. The dart loses about $0.11 per trip after costs; that is the
+price of the trade count, and the rider's two trend rides more than pay
+for it.
 
 ## Files
 
